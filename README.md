@@ -1,16 +1,25 @@
-## Hi there 👋
+👨‍💻 About Me
 
-<!--
-**ridhonuraulia/ridhonuraulia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello! I am RIDHO NUR AULIA, an Electrical Engineering student/graduate with a strong passion for bridging hardware, intelligent control systems, and electrical power infrastructure.
 
-Here are some ideas to get you started:
+🎓 Major: Electrical Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤖 Core Focus: Robotics, ROS 2, and Embedded Linux
+
+⚡ Special Interest: Power System Analysis & Electrical Transmission
+
+🌱 Currently Exploring: Autonomous robotics development with ROS 2 and electrical grid simulation.
+
+📫 How to reach me: ridhonuraulia@gmail.com
+
+🛠️ Tech Stack & Engineering Tools
+
+Here are the programming languages, frameworks, and engineering software I work with:
+
+💻 Programming & Robotics Systems
+
+⚡ Electrical Engineering, PCB & Mechanical Design (CAD)
+
+📊 GitHub Statistics
+
+🤝 Let's Connect!
