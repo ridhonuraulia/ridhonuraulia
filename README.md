@@ -10,9 +10,16 @@ Hello! I am RIDHO NUR AULIA, an Electrical Engineering student/graduate with a s
 
 🌱 Currently Exploring: Autonomous robotics development with ROS 2 and electrical grid simulation.
 
-📫 How to reach me: ridhonuraulia@gmail.com
-
 🛠️ Tech Stack & Engineering Tools
+### 🚀 Featured Projects
+
+| Project | Tech Stack | Engineering Focus & Outcome |
+| :--- | :--- | :--- |
+| **[armbian-esp32-gpio-bridge](https://github.com/ridhonuraulia/armbian-esp32-gpio-bridge)** | `ROS 2` `Python` `C++` `Gazebo` | Developed offboard MAVLink control and real-time object detection node; benchmarked loop latency and CPU footprint in SITL simulation. |
+| **[Embedded Linux Pan-Tilt Visual Tracker](https://github.com/ridhonuraulia/TRAKING-KAMERA-MENGGUANAKN-2-AXIS-mengguankan-servo-sg90-dan-webcam)** | `Linux` `C` `Python` `UART` | Built a 2-axis camera tracking controller on Armbian SBC interfacing with microcontroller actuators; compared PID vs. Bang-Bang settling time. |
+| **[wye and delta connections](https://github.com/ridhonuraulia/praktikum-transformator-wye-delta)** | `ETAP` `AutoCAD` | Modeled a multi-bus high-voltage transmission network to evaluate voltage drop, power losses, and short-circuit protection coordination. |
+
+
 
 Here are the programming languages, frameworks, and engineering software I work with:
 
